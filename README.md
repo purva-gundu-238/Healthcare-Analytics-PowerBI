@@ -14,16 +14,16 @@ Power BI Desktop
 ## Preview
 
 ### Executive Summary
-![Executive Summary](executive-summary.png.png)
+![Executive Summary](executive-summary.png)
 
 ### Clinical Operations
-![Clinical Operations](clinical-operations.png.png)
+![Clinical Operations](clinical-operations.png)
 
 ### Financial Performance
-![Financial Performance](financial-performance.png.png)
+![Financial Performance](financial-performance.png)
 
 ### Lab & Diagnosis
-![Lab and Diagnosis](lab-diagnosis.png.png)
+![Lab and Diagnosis](lab-diagnosis.png)
 
 ## How to open
 Download `Healthcare.pbix` and open it in Power BI Desktop.
